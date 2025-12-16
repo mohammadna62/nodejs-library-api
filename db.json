@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Amin Saeedi",
+      "username": "01010101",
+      "email": "test@gmail.com",
+      "crime": 0,
+      "role": "ADMIN"
+    },
+    {
+      "id": 2,
+      "name": "Qadir Yolme",
+      "username": "Q_Yolme",
+      "email": "test@gmail.com",
+      "crime": 0,
+      "role": "ADMIN"
+    },
+    {
+      "id": 3,
+      "name": "Ehsan Mmdi",
+      "username": "ehs",
+      "email": "test@gmail.com",
+      "crime": 90000,
+      "role": "ADMIN"
+    },
+    {
+      "id": "ad74d8f6-3e15-44ac-841b-9437e87bb913",
+      "name": "ali",
+      "username": "ali_mmdi",
+      "email": "ali@gmail.com",
+      "crime": 0,
+      "role": "USER"
+    },
+    {
+      "id": "fc9b7cd0-173c-4f5f-9bc8-ec9c062d7379",
+      "name": "mohammad",
+      "username": "mmd_salahi",
+      "email": "mmd@gmail.com",
+      "crime": 0,
+      "role": "USER"
+    }
+  ],
+  "books": [
+    {
+      "id": 2,
+      "title": "Nodejs Book",
+      "author": "Person 1",
+      "price": 200000,
+      "free": 0
+    },
+    {
+      "id": "bca35e0a-aa9d-424a-ac23-1afcc99eacf9",
+      "title": "Nodejs Book 2",
+      "author": "Person 2",
+      "price": 400000,
+      "free": 1
+    },
+    {
+      "id": "78ee9a88-1cc9-4ec5-a740-c6381d854bc9",
+      "title": "Irene Miller",
+      "author": "Scott Wilkinson",
+      "price": 56.99,
+      "email": "Lenore.Kerluke57@hotmail.com",
+      "free": 1
+    },
+    {
+      "id": "c87c51a5-4c3f-439d-aac9-20bee3d5f800",
+      "title": "Maria West",
+      "author": "Cornelius Gulgowski",
+      "price": 724.01,
+      "email": "Stacey.Tillman8@hotmail.com",
+      "free": 1
+    },
+    {
+      "id": "be73a9cd-e39a-4093-a5e1-a4a6c88f254e",
+      "title": "Mack Tremblay",
+      "author": "Jessica Stanton",
+      "price": 523.67,
+      "email": "Kurt.Ziemann22@hotmail.com",
+      "free": 1
+    },
+    {
+      "id": "5fe22724-e64e-41a9-8cff-09e917137f36",
+      "title": "Angel Hermiston",
+      "author": "Hilda Boyer",
+      "price": 798.02,
+      "free": 1
+    },
+    {
+      "id": "f5afdffc-f3b2-466c-bd99-7a609b02a2ae",
+      "title": "Mr. Max Stoltenberg",
+      "author": "Annette Dooley",
+      "price": 462.17,
+      "free": 1
+    }
+  ],
+  "rents": [
+    { "id": 1, "userID": 1, "bookID": 1 },
+    {
+      "id": "8055d5dd-81c8-4d81-8853-89d9f07c7dad",
+      "userID": "fc9b7cd0-173c-4f5f-9bc8-ec9c062d7379",
+      "bookID": 2
+    }
+  ]
+}
